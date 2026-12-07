@@ -1,0 +1,16 @@
+{
+  "name": "practical_web",
+  "version": "1.0.0",
+  "description": "practical website to lay my hands on",
+  "license": "ISC",
+  "author": "Adenike",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
